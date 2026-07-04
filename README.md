@@ -1,7 +1,5 @@
 # Sanskrit-to-English Neural Machine Translation
 
-## **Natural Language Understanding — Assignment 2**
-### Joydeep Roy · G25AIT1076
 
 ---
 
