@@ -1,0 +1,19 @@
+{
+  "model": "lstm_attention",
+  "decode": "greedy",
+  "params": 11106048,
+  "beam": 1,
+  "vocab": 8000,
+  "epochs_run": 27,
+  "infer_time_s": 11.55,
+  "test_bleu_corpus": 6.29,
+  "test_bertscore_f1": 0.1885,
+  "dev_bleu_corpus": 6.84,
+  "dev_bleu_sent_smooth": 7.49,
+  "dev_chrf": 23.45,
+  "dev_infer_time_s": 12.97,
+  "dev_bertscore_f1": 0.1863,
+  "test_bleu_sent_smooth": 7.7,
+  "test_chrf": 23.55,
+  "test_infer_time_s": 11.55
+}

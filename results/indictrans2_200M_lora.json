@@ -1,0 +1,19 @@
+{
+  "model": "indictrans2_200M_lora",
+  "base": "ai4bharat/indictrans2-indic-en-dist-200M",
+  "decode": "beam",
+  "beam": 5,
+  "params": 211780608,
+  "epochs": 3,
+  "infer_time_s": 128.73,
+  "test_bleu_corpus": 20.51,
+  "test_bertscore_f1": 0.5587,
+  "dev_bleu_corpus": 20.79,
+  "dev_bleu_sent_smooth": 19.99,
+  "dev_chrf": 49.83,
+  "dev_bertscore_f1": 0.5637,
+  "dev_infer_time_s": 127.54,
+  "test_bleu_sent_smooth": 20.21,
+  "test_chrf": 48.82,
+  "test_infer_time_s": 128.73
+}

@@ -1,0 +1,20 @@
+{
+  "model": "nllb600_lora_preprocessed",
+  "base": "facebook/nllb-200-distilled-600M",
+  "decode": "beam",
+  "beam": 5,
+  "params": 623724544,
+  "epochs": 3,
+  "train_pairs_after_cleaning": 9857,
+  "infer_time_s": 210.02,
+  "test_bleu_corpus": 22.61,
+  "test_bertscore_f1": 0.6141,
+  "dev_bleu_corpus": 23.81,
+  "dev_bleu_sent_smooth": 21.19,
+  "dev_chrf": 51.49,
+  "dev_bertscore_f1": 0.623,
+  "dev_infer_time_s": 190.1,
+  "test_bleu_sent_smooth": 20.2,
+  "test_chrf": 49.92,
+  "test_infer_time_s": 210.02
+}

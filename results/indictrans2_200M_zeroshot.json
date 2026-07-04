@@ -1,0 +1,18 @@
+{
+  "model": "indictrans2_200M_zeroshot",
+  "base": "ai4bharat/indictrans2-indic-en-dist-200M",
+  "decode": "beam",
+  "beam": 5,
+  "params": 211780608,
+  "infer_time_s": 77.57,
+  "test_bleu_corpus": 14.53,
+  "test_bertscore_f1": 0.5067,
+  "dev_bleu_corpus": 16.37,
+  "dev_bleu_sent_smooth": 15.15,
+  "dev_chrf": 44.99,
+  "dev_bertscore_f1": 0.5234,
+  "dev_infer_time_s": 84.74,
+  "test_bleu_sent_smooth": 13.71,
+  "test_chrf": 43.75,
+  "test_infer_time_s": 77.57
+}

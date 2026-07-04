@@ -1,0 +1,60 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+loaded tiny subset
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 74053.71it/s]
+model loaded; total params: 615,073,792
+trainable params: 4,325,376 || all params: 619,399,168 || trainable%: 0.6983
+Map:   0%|          | 0/32 [00:00<?, ? examples/s]Map: 100%|██████████| 32/32 [00:00<00:00, 7984.40 examples/s]
+tokenized ok; example keys: ['input_ids', 'attention_mask', 'labels']
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:05<00:05,  5.39s/it]                                              50%|█████     | 1/2 [00:05<00:05,  5.39s/it]100%|██████████| 2/2 [00:07<00:00,  3.36s/it]                                             100%|██████████| 2/2 [00:07<00:00,  3.36s/it]                                             100%|██████████| 2/2 [00:07<00:00,  3.36s/it]100%|██████████| 2/2 [00:07<00:00,  3.67s/it]
+{'loss': '2.805', 'grad_norm': '0.2835', 'learning_rate': '0.0002', 'epoch': '0.25'}
+{'loss': '2.408', 'grad_norm': '0.2885', 'learning_rate': '0.0001', 'epoch': '0.5'}
+{'train_runtime': '7.35', 'train_samples_per_second': '2.177', 'train_steps_per_second': '0.272', 'train_loss': '2.606', 'epoch': '0.5'}
+training 2 steps ok
+forced_bos id: 256047
+Traceback (most recent call last):
+  File "/private/tmp/claude-502/-Users-joydeep-1-PycharmProjects-sanskrit-nlp/eb1a58bf-fc4e-4d7b-8b9a-2fbcf7a8cb7d/scratchpad/smoke_tier3.py", line 63, in <module>
+    gen = model.generate(**enc, forced_bos_token_id=forced, num_beams=2, max_length=64)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/peft/peft_model.py", line 2461, in generate
+    outputs = self.base_model.generate(**kwargs)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/transformers/generation/utils.py", line 2548, in generate
+    model_kwargs = self._prepare_encoder_decoder_kwargs_for_generation(
+        inputs_tensor, model_kwargs, model_input_name, generation_config
+    )
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/transformers/generation/utils.py", line 817, in _prepare_encoder_decoder_kwargs_for_generation
+    model_kwargs["encoder_outputs"]: ModelOutput = encoder(**encoder_kwargs)
+                                                   ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/transformers/utils/generic.py", line 1040, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/transformers/utils/output_capturing.py", line 252, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/transformers/models/m2m_100/modeling_m2m_100.py", line 557, in forward
+    inputs_embeds = self.embed_tokens(input_ids)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/transformers/models/m2m_100/modeling_m2m_100.py", line 77, in forward
+    return super().forward(input_ids) * self.embed_scale
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/torch/nn/modules/sparse.py", line 189, in forward
+    return F.embedding(
+           ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        self.sparse,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/joydeep_1/PycharmProjects/sanskrit-nlp/.venv/lib/python3.13/site-packages/torch/nn/functional.py", line 2567, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Placeholder storage has not been allocated on MPS device!

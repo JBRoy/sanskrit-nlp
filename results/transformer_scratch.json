@@ -1,0 +1,22 @@
+{
+  "model": "transformer_scratch",
+  "decode": "greedy",
+  "params": 9420800,
+  "beam": 1,
+  "vocab": 8000,
+  "d_model": 256,
+  "layers": 4,
+  "dropout": 0.2,
+  "epochs_run": 22,
+  "infer_time_s": 36.85,
+  "test_bleu_corpus": 6.15,
+  "test_bertscore_f1": 0.28,
+  "dev_bleu_corpus": 6.55,
+  "dev_bleu_sent_smooth": 8.14,
+  "dev_chrf": 29.72,
+  "dev_infer_time_s": 24.88,
+  "dev_bertscore_f1": 0.2865,
+  "test_bleu_sent_smooth": 8.46,
+  "test_chrf": 29.98,
+  "test_infer_time_s": 36.85
+}

@@ -1,0 +1,30 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+loaded tiny subset
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 105964.85it/s]
+model loaded; total params: 615,073,792
+trainable params: 4,325,376 || all params: 619,399,168 || trainable%: 0.6983
+Map:   0%|          | 0/32 [00:00<?, ? examples/s]Map: 100%|██████████| 32/32 [00:00<00:00, 10353.11 examples/s]
+tokenized ok; example keys: ['input_ids', 'attention_mask', 'labels']
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:02<00:02,  2.61s/it]                                              50%|█████     | 1/2 [00:02<00:02,  2.61s/it]100%|██████████| 2/2 [00:03<00:00,  1.53s/it]                                             100%|██████████| 2/2 [00:03<00:00,  1.53s/it]                                             100%|██████████| 2/2 [00:03<00:00,  1.53s/it]100%|██████████| 2/2 [00:03<00:00,  1.69s/it]
+{'loss': '2.769', 'grad_norm': '0.272', 'learning_rate': '0.0002', 'epoch': '0.25'}
+{'loss': '2.481', 'grad_norm': '0.2988', 'learning_rate': '0.0001', 'epoch': '0.5'}
+{'train_runtime': '3.383', 'train_samples_per_second': '4.729', 'train_steps_per_second': '0.591', 'train_loss': '2.625', 'epoch': '0.5'}
+training 2 steps ok
+forced_bos id: 256047
+  SA: एक्लिप्स् इति प्रोग्रामर् कृते दोषान्वेषणे अपि साहाय्यं करोत
+  REF: Eclipse also helps the programmer to find out errors.
+  HYP: The programming of Eclipse also helps in finding fault.
+
+  SA: विश्वासकारणादेव समभाषि मया वचः। इति यथा शास्त्रे लिखितं तथैव
+  REF: "We having the same spirit of faith, according as it is writ
+  HYP: I say to those who have believed, "Let them speak". And we s
+
+  SA: तदा, तत्स्वयं ड्रैवर निमित्तम् अन्वेष्यति। अहं 'Cancel' इत्य
+  REF: Then it will automatically begin searching for drivers. I wi
+  HYP: He's going to look for his own driver. I'm not even going to
+
+  SA: सर्वेभ्यः इटरेशन्-अर्थम्, iterator इतीदं प्रत्येकस्मै इण्डेक
+  REF: The iterator will be set to each of the indices values for e
+  HYP: For all iterations, the iterator is set to an index value fo
+
+SMOKE TEST PASSED

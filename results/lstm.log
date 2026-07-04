@@ -1,0 +1,66 @@
+device: mps
+epoch  0 | loss 6.556 | dev chrF 12.35
+epoch  1 | loss 5.417 | dev chrF 13.89
+epoch  2 | loss 4.880 | dev chrF 18.26
+epoch  3 | loss 4.421 | dev chrF 19.41
+epoch  4 | loss 3.995 | dev chrF 20.39
+epoch  5 | loss 3.598 | dev chrF 21.22
+epoch  6 | loss 3.237 | dev chrF 21.27
+epoch  7 | loss 2.928 | dev chrF 21.57
+epoch  8 | loss 2.663 | dev chrF 20.90
+epoch  9 | loss 2.453 | dev chrF 21.99
+epoch 10 | loss 2.282 | dev chrF 21.01
+epoch 11 | loss 2.155 | dev chrF 22.39
+epoch 12 | loss 2.060 | dev chrF 22.75
+epoch 13 | loss 1.983 | dev chrF 21.14
+epoch 14 | loss 1.926 | dev chrF 21.32
+epoch 15 | loss 1.776 | dev chrF 22.13
+epoch 16 | loss 1.675 | dev chrF 23.14
+epoch 17 | loss 1.640 | dev chrF 22.72
+epoch 18 | loss 1.620 | dev chrF 22.22
+epoch 19 | loss 1.590 | dev chrF 22.46
+epoch 20 | loss 1.573 | dev chrF 22.64
+epoch 21 | loss 1.558 | dev chrF 23.55
+epoch 22 | loss 1.551 | dev chrF 23.12
+epoch 23 | loss 1.547 | dev chrF 22.90
+epoch 24 | loss 1.541 | dev chrF 23.16
+epoch 25 | loss 1.538 | dev chrF 22.98
+epoch 26 | loss 1.535 | dev chrF 22.98
+early stop
+best dev chrF (subset): 23.55
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 7667.72it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-large
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 7501.05it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-large
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+===RESULT_JSON_BEGIN===
+{"model": "lstm_attention", "decode": "greedy", "params": 11106048, "beam": 1, "vocab": 8000, "epochs_run": 27, "infer_time_s": 11.55, "test_bleu_corpus": 6.29, "test_bertscore_f1": 0.1885, "dev_bleu_corpus": 6.84, "dev_bleu_sent_smooth": 7.49, "dev_chrf": 23.45, "dev_infer_time_s": 12.97, "dev_bertscore_f1": 0.1863, "test_bleu_sent_smooth": 7.7, "test_chrf": 23.55, "test_infer_time_s": 11.55}
+===RESULT_JSON_END===
+
